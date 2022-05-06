@@ -3,8 +3,6 @@ Welcome to the 05022022DataFinalProject wiki!
 Note: This link also shows a good flow :  https://github.com/Kunena/Kunena-Forum/wiki/Create-a-new-branch-with-git-and-manage-branches
 
 
-Ideal GitHub workflow
-
 The ideal GitHub flow:
 * Make sure you’re updated with the `main` branch:
     * git checkout main
